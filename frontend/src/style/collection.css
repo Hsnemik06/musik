@@ -1,0 +1,167 @@
+.collection-page {
+  padding: 20px;
+  color: #fff;
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.transparent-add-button {
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.transparent-add-button:hover {
+  opacity: 1;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+.playlist-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.playlist-card,
+.favorite-card {
+  background: #9c9898;
+  border-radius: 10px;
+  padding: 5px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: background 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.playlist-card:hover,
+.favorite-card:hover {
+  background: #464343;
+  transform: scale(1.02);
+}
+
+.playlist-cover {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 8px;
+  background-color: transparent; /* hilangkan warna latar belakang */
+  padding: 0; /* pastikan tidak ada padding */
+}
+
+.playlist-cover img {
+  width: 800%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px; /* sama dengan .playlist-cover agar rapi */
+  background-color: transparent; /* hilangkan latar belakang tambahan */
+}
+
+.playlist-name,
+.favorite-text {
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 6px;
+  margin-bottom: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.favorite-icon {
+  font-size: 2rem;
+  margin-bottom: 4px;
+  color: red;
+}
+
+
+.playlist-followers {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.playlist-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.default-playlist-label {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #aaa;
+  text-align: center;
+  font-style: italic;
+}
+
+.header-section h2 {
+  font-size: 20px;
+  margin: 16px 0 8px;
+  color: #b39e68;
+}
+
+.favorite-text {
+  color: #ede0e0; 
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.favorites-section {
+  margin-top: 40px;
+}
+
+.favorite-card {
+  background: #9c9898;
+  border-radius: 10px;
+  padding: 10px;
+  width: 120px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: background 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.favorite-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: red;
+}
+
+.favorite-card .playlist-cover {
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+}
+
+.favorite-card .playlist-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

@@ -1,0 +1,132 @@
+.playlist-detail-container {
+  padding: 30px;
+  color: #fff;
+  background-color: #f2edec;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.playlist-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.playlist-cover {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.playlist-info {
+  margin-left: 30px;
+}
+
+.playlist-info h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.playlist-info p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #ccc;
+}
+
+.playlist-songs {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.playlist-song-row {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.playlist-song-row:hover {
+  background-color: #524b4b;
+}
+
+.song-index {
+  width: 30px;
+  text-align: center;
+  color: #aaa;
+}
+
+.song-cover {
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.song-details {
+  flex-grow: 1;
+}
+
+.song-title {
+  font-weight: 500;
+}
+
+.song-artist {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.song-action {
+  background: none;
+  border: none;
+  color: #bbb;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.2s;
+}
+
+.song-action:hover {
+  color: #fff;
+}.playlist-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.playlist-play-button,
+.playlist-options {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.playlist-play-button:hover,
+.playlist-options:hover {
+  background-color: #555;
+}
+
+.delete-song-button {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  cursor: pointer;
+  margin-left: auto;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+}
+
+.delete-song-button:hover {
+  color: #ff1a1a;
+}

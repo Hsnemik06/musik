@@ -1,0 +1,60 @@
+/* Styling untuk halaman profil */
+.profile-page {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.profile-page h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+.profile-info {
+  margin-top: 1rem;
+}
+
+.profile-info p {
+  font-size: 1rem;
+  color: #555;
+  margin: 0.5rem 0;
+}
+
+.profile-info strong {
+  color: #111;
+}
+
+/* Styling untuk ikon profil (pojok kanan atas atau navbar) */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.profile:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.profile img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+
+.profile p {
+  font-size: 0.9rem;
+  color: #333;
+  margin: 0;
+}

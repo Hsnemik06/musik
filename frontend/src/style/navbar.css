@@ -1,0 +1,78 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* pastikan di atas konten lain */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #dcd5d5;
+  color: rgb(32, 18, 18);
+  height: 60px;
+}
+
+/* Bagian kiri: menu dan logo */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Search di tengah pakai position absolute */
+.search-bar {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #605f62;
+  border-radius: 20px;
+  padding: 5px 15px;
+  display: flex;
+  align-items: center;
+  width: 300px;
+}
+input::placeholder {
+ color: #f1ebeb; 
+ opacity: 1; 
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  color: #f1ebeb; 
+  width: 100%;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Icon profil di kanan */
+.profile-icon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.profile-container {
+  position: relative;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 999;
+  min-width: 150px;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f0f0;
+}

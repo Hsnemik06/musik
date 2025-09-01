@@ -1,0 +1,50 @@
+.song-recommendation {
+  padding: 20px;
+  margin-bottom: 60px;
+}
+
+.song-recommendation h2 {
+  margin-bottom: 16px;
+  font-size: 20px;
+  color: #222;
+}
+
+.song-grid {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.song-box {
+  flex: 0 0 auto;
+  width: 120px;
+  text-align: center;
+  color: #111;
+  transition: transform 0.3s ease;
+}
+
+.song-box:hover {
+  transform: scale(1.05);
+}
+
+.song-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.song-label strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.song-label span {
+  font-size: 12px;
+  color: #555;
+}
